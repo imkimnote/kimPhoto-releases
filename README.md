@@ -4,6 +4,16 @@
 
 ## 받기
 
+### 가장 쉬운 방법 — 작은 설치 파일 (약 2MB)
+
+**[kimPhoto 설치 파일 받기](https://github.com/imkimnote/kimPhoto-releases/releases/latest/download/kimPhoto-Setup-web.exe)**
+
+- 처음 설치 · 업데이트 · 다시 설치 모두 이 파일 하나로 됩니다. 실행하면 이 PC 에 맞는 파일을 인터넷에서 받아 설치합니다.
+- 이미 최신 버전이 설치되어 있으면 [kimPhoto 열기] 와 [다시 설치] 중에서 고릅니다.
+- 파란 "Windows의 PC 보호" 창이 뜨면 **[추가 정보] → [실행]** 을 누르세요.
+
+### 설치 파일을 직접 받기
+
 오른쪽 **Releases** 에서 최신 버전을 고르고, 아래 파일 중 하나를 받으세요.
 
 | 파일 | 언제 |
